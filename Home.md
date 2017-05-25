@@ -21,9 +21,8 @@ Next, we'll initialize the MySQL data directory, which is where MySQL stores its
 ```bash
 sudo mysql -u root -p
 ```
-This will ask you for the password you already set and will log you in to the Mysql server. Now it's time to create a new user to log into the database without using the sudo privileges, to do this, just follow the next SQL statements.
+This will ask you for the password you already set and will log you in to the Mysql server. Now it's time to create a new core_latatuadora database , to do this, just follow the next SQL statements.
 
-> Don't forget to change the username and the password on the code below!
 
 ```SQL
 CREATE DATABASE core_latatuadora;
