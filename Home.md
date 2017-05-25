@@ -1,4 +1,4 @@
-```### Mysql installation/configuration.<a name="database"></a> <sub><sub><sub><sub>[Index](#index)</sub></sub></sub></sub>
+### Mysql installation/configuration.<a name="database"></a> <sub><sub><sub><sub>[Index](#index)</sub></sub></sub></sub>
 
 First we need to install mysql on an empty system, we're considering an **Ubuntu/Debian AWS Machine**, this tutorial may differ considering the *NIX system to be used.
 To install _mysql_ on your system, just type on your terminal prompt:
