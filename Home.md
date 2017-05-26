@@ -25,6 +25,6 @@ This will ask you for the password you already set and will log you in to the My
 
 
 ```SQL
-CREATE DATABASE core_latatuadora;
+CREATE DATABASE latatuadora_core;
 ```
 Logout from mysql server.
