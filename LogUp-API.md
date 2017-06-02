@@ -43,10 +43,10 @@ An example to register a new studio:
 	"styles": [{"styleId": 1}, {"styleId": 2}],
 	"form": "studio",
 	"name": "tatattoo",
-	"email": "asdsdsddd@sdfvffdggz.com",
+	"email": "email@email.com",
 	"password": "password",
 	"state": "CDMX",
 	"suburb": "centro",
-	"town": "cuahu"
+	"town": "cuahutemoc"
 } 
 ```
