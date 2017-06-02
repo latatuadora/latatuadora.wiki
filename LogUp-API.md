@@ -27,3 +27,6 @@ Styles array have contain:
 
 - ```styleId``` : integer, **required**
 
+The response will be a Token for example:
+
+`token: <token>`
