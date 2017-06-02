@@ -16,9 +16,9 @@ where you have to send the values ​​that are specified below
 - ```email``` : String, **required**
 - ```city``` : String
 - ```certCofepris``` : Boolean
-- ```profileImgUrl``` : <File>
+- ```profileImgUrl``` : File
 - ```about ``` : String
-- ```reference``` : <File> 
+- ```reference``` : File
 - ```shedule ```: Array
 - ```styles ```: Array
 
