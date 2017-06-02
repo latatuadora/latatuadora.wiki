@@ -1,4 +1,4 @@
-# Quotation API
+# Logup API
 
 Through the quotation API you may obtain a tattoo quote by sending a POST request to 
 
