@@ -17,11 +17,16 @@ where you have to send the values ​​that are specified below:
 - ```city``` : String
 - ```certCofepris``` : Boolean
 - ```profileImgUrl``` : File
-- ```about ``` : String
+- ```about``` : String
 - ```reference``` : File
-- ```shedule ```: Array
-- ```styles ```: Array
+- ```shedule```: Array
+- ```styles```: Array
 
+Shedule array have contain:
+
+- ```dayId``` : integer, **required**
+- ```start```: integer, **required**
+- ```end ```: integer, **required**
 
 
 
