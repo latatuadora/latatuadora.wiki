@@ -10,12 +10,15 @@ where you have to send the values ​​that are specified below:
 - ```name``` : String, **required**
 - ```telephone``` : integer, <min length: 8, max length: 10>
 - ```email``` : String, **required**
-- ```city``` : String
 - ```certCofepris``` : Boolean
 - ```profileImgUrl``` : File
 - ```about``` : String
 - ```shedule```: Array
 - ```styles```: Array
+- ```town```: String
+- ```suburb```: String
+- ```state```: String
+
 
 Shedule array have contain:
 
@@ -30,3 +33,19 @@ Styles array have contain:
 The response will be a Token for example:
 
 `token: <token>`
+
+
+
+An example to register a new studio:
+
+{
+	"shedule":[{"dayId": 1, "start": 8, "end": 15 }, {"dayId": 2, "start": 8, "end": 15 }, {"dayId": 3, "start": 8, "end": 15 }],
+	"styles": [{"styleId": 1}, {"styleId": 2}],
+	"form": "studio",
+	"name": "tatattoo",
+	"email": "asdsdsddd@sdfvffdggz.com",
+	"password": "password",
+	"state": "CDMX",
+	"suburb": "centro",
+	"town": "cuahu"
+} 
