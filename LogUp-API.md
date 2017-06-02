@@ -2,7 +2,7 @@
 
 Through the quotation API you may registrer a new User or Studio or Freelancer by sending a POST request to 
 
-`/logup
+`/logup`
 
 where you have to send the values ​​that are specified below:
 
