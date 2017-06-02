@@ -28,5 +28,8 @@ Shedule array have contain:
 - ```start```: integer, **required**
 - ```end ```: integer, **required**
 
+Styles array have contain:
+
+- ```styleId``` : integer, **required**
 
 
