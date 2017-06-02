@@ -1,6 +1,6 @@
 # Logup API
 
-Through the quotation API you may obtain a tattoo quote by sending a POST request to 
+Through the quotation API you may registrer a new User or Studio or Freelancer by sending a POST request to 
 
 `/logup
 
