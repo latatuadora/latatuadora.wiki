@@ -37,7 +37,7 @@ The response will be a Token for example:
 
 
 An example to register a new studio:
-
+```
 {
 	"shedule":[{"dayId": 1, "start": 8, "end": 15 }, {"dayId": 2, "start": 8, "end": 15 }, {"dayId": 3, "start": 8, "end": 15 }],
 	"styles": [{"styleId": 1}, {"styleId": 2}],
@@ -49,3 +49,4 @@ An example to register a new studio:
 	"suburb": "centro",
 	"town": "cuahu"
 } 
+```
