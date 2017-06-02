@@ -14,9 +14,8 @@ Through the quotation api you can consult tattoos quotes using a request with PO
 - ```certCofepris``` : Boolean
 - ```profileImgUrl``` : <file>
 - ```about ``` : String
-- ```shedule ```: <array>
-- ```styles ```: <array>
-
+- ```shedule ```: Array
+- ```styles ```: Array
 
 
 
