@@ -12,7 +12,11 @@ First update your package index and install the `mysql-server` package.
 sudo apt-get update
 sudo apt-get install mysql-server
 ```
-This will ask you for the password you already set and will log you in to the MySQL server. Now it's time to create a new user to log into the database without using the sudo privileges, to do this, just follow the next SQL statements.
+This will ask you for the password you already set and will log you in to the MySQL server. 
+
+## Configuring MySQL
+
+Now it's time to create a new user to log into the database without using the sudo privileges, to do this, just follow the next SQL statements.
 ```
 CREATE USER 'username'@'localhost' IDENTIFIED BY 'some_password';
 GRANT ALL PRIVILEGES ON * . * TO 'username'@'localhost';
@@ -20,8 +24,6 @@ FLUSH PRIVILEGES;
 CREATE DATABASE latatuadora_core CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 
-
-## Configuring MySQL
 
 # Install NVM
 
