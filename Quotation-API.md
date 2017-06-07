@@ -21,9 +21,9 @@ where you have to send the values ​​that are specified below:
 
 If you send a studioId the response will be:
 
-`Are you quoting with study`
+`{messsage: Are you quoting with study}`
 
 If you don't send a studioId the answer will be minAmount and maxAmount values for example:
 
-`minAmount: 300, maxAmount: 500`
+`{minAmount: 300, maxAmount: 500}`
 
