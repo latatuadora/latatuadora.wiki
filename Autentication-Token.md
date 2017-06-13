@@ -6,7 +6,7 @@ To authenticate you have to send a HTTP Header called `Authorization` with the t
 ## Syntax
 
 ```
-Authorization: token: <token>
+Authorization:{ token: <token> }
 ```
 
 If the token is invalid the response will be
