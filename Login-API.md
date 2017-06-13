@@ -2,7 +2,7 @@
 
 Through the Login API you may log a User or Studio or Freelancer by sending a POST request to 
 
-`/login`
+`<apiurl>/login`
 
 where you have to send the values ​​that are specified below:
 
