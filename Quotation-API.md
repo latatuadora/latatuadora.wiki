@@ -25,5 +25,5 @@ If you send a studioId the response will be:
 
 If you don't send a studioId the answer will be minAmount and maxAmount values for example:
 
-`{minAmount: 300, maxAmount: 500}`
+`{minAmount: 300, maxAmount: 500, styletext:  "styetext"}`
 
