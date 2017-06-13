@@ -6,4 +6,6 @@ To authenticate you have to send the header called Authorization with the token 
 
 If the token is invalid the response will be
 
+```
 {messsage: "invalid token"}
+```
