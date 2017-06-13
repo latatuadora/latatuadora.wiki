@@ -11,4 +11,9 @@ where you have to send the values ​​that are specified below:
 
 The response will be a Token for example:
 
-`{token: <token>}`
+`{
+   token: <token>,
+   usertype: Integer  
+}`
+
+where `usertype` the identifier of the type of user
