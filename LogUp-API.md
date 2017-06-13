@@ -1,6 +1,6 @@
 # Logup API
 
-Through the quotation API you may registrer a new User or Studio or Freelancer by sending a POST request to 
+Through the logup API you may registrer a new User or Studio or Freelancer by sending a POST request to 
 
 `/logup`
 
@@ -10,6 +10,7 @@ where you have to send the values ​​that are specified below:
 - ```name``` : String, **required**
 - ```telephone``` : integer, <min length: 8, max length: 10>
 - ```email``` : String, **required**
+- ```password``` : String, **required**
 - ```certCofepris``` : Boolean
 - ```profileImgUrl``` : File
 - ```about``` : String
