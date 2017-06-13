@@ -1,7 +1,13 @@
+
 # Basic Stack
 
 -MySQL 5.7
--NVM 
+
+-NVM
+
+-Sailsjs 
+
+-Foreverjs
 
 # MySQL Installation/Configuration
 
