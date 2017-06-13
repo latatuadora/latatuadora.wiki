@@ -19,10 +19,12 @@ The response will be a Token for example:
 where `usertype` the identifier of the type of user, based on userType constants:
 
 
-`userType:{
+```
+userType:{
         admin: 1,
         user: 2,
         studio: 3,
         freelance: 4,
         quotient: 5
-    }`
+    }
+```
