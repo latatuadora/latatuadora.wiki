@@ -1,1 +1,14 @@
 # Login API
+
+Through the Login API you may log a User or Studio or Freelancer by sending a POST request to 
+
+`/login`
+
+where you have to send the values ​​that are specified below:
+
+- ```email``` : String, **required**
+- ```password``` : String, **required**
+
+The response will be a Token for example:
+
+`{token: <token>}`
