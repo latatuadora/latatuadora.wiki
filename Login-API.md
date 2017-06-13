@@ -16,4 +16,11 @@ The response will be a Token for example:
    usertype: Integer  
 }`
 
-where `usertype` the identifier of the type of user
+where `usertype` the identifier of the type of user, based on userType constants:
+`userType:{
+        admin: 1,
+        user: 2,
+        studio: 3,
+        freelance: 4,
+        quotient: 5
+    }`
