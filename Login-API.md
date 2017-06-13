@@ -16,7 +16,7 @@ The response will be a Token for example:
    usertype: Integer  
 }`
 
-where `usertype` the identifier of the type of user, based on userType constants:
+where `usertype` is the identifier of the type of user, based on userType constants:
 
 
 ```
