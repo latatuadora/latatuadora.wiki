@@ -17,6 +17,8 @@ The response will be a Token for example:
 }`
 
 where `usertype` the identifier of the type of user, based on userType constants:
+
+
 `userType:{
         admin: 1,
         user: 2,
