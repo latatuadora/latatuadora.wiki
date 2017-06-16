@@ -12,8 +12,8 @@ where you have to send the values ​​that are specified below:
 The response will be a Token and an indentifier usertype for example:
 
 `{
-   token: <token>,
-   usertype: Integer  
+   "token": <token>,
+   "usertype": Integer  
 }`
 
 where `usertype` is the identifier of the type of user, based on userType constants:
