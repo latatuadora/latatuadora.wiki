@@ -11,18 +11,18 @@ The Token expires in 7 days from the moment of creation.
 Authorization: <token> 
 ```
 
-If the token is invalid the response will be:
+If the token is invalid the status code will be 403 and the response will be:
 
 ```
 {"message": "invalid token"}
 ```
-If the token is expired the response will be:
+If the token is expired the status code will be 403 andthe response will be:
 
 ```
 {"message": "jwt expired"}
 ```
 
-If the header is not sent the response will be:
+If the header is not sent the status code will be 403 and the response will bee:
 
 ```
 {"message": "You are not permitted to perform this action."}
