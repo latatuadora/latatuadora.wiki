@@ -10,9 +10,8 @@ To add a new favorite you have to send a POST request to:
 ```
 where you have to send the header Autorization and values ​​that are specified below:
 
-```
-tattooId: <integer> **required**
-```
+```tattooId: <integer> ``` **required**
+
 The response will be:
 
 ```
