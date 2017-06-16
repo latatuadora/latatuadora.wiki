@@ -16,7 +16,7 @@ If the token is invalid the response will be:
 ```
 {"message": "invalid token"}
 ```
-If the token is expires the response will be:
+If the token is expired the response will be:
 
 ```
 {"message": "jwt expired"}
