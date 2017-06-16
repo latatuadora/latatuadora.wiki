@@ -13,7 +13,7 @@ The response will be a Token and an indentifier usertype for example:
 
 `{
    "token": <token>,
-   "usertype": Integer  
+   "usertype": <Integer>  
 }`
 
 where `usertype` is the identifier of the type of user, based on userType constants:
