@@ -3,16 +3,29 @@
 To perform any action within the application you need to authenticate,
 To authenticate you have to send a HTTP Header called `Authorization` with the token you received when you login.
 
+The Token expires in 7 days from the moment of creation.
+
 ## Syntax
 
 ```
-Authorization: Basic <token> 
+Authorization: <token> 
 ```
 
-If the token is invalid the response will be
+If the token is invalid the response will be:
 
 ```
-{message: "invalid token"}
+{"message": "invalid token"}
+```
+If the token is expires the response will be:
+
+```
+{"message": "jwt expired"}
+```
+
+If the header is not sent the response will be:
+
+```
+{"message": "You are not permitted to perform this action."}
 ```
 
 
