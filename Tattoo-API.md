@@ -29,20 +29,52 @@ where you have to send the [Header Autorization](https://github.com/amorenoh90/l
 The response will be an array like this:
 
 ```
-[{
-        "tattooId": 1,
+[
+    {
+        "tattooId": {
+            "id": 1,
+            "dimensionsX": 3,
+            "dimensionsY": 4,
+            "image": url/image.jpg,
+            "name": "tattoooooo",
+            "publicate": false,
+            "votes": null,
+            "createdAt": "2017-06-16T20:25:55.000Z",
+            "updatedAt": "2017-06-16T20:25:55.000Z",
+            "element": 1,
+            "partbody": 2,
+            "style": 4,
+            "artistId": 2,
+            "freelancerId": null
+        },
         "userId": 1,
-        "id": 2,
-        "createdAt": "2017-06-16T19:57:13.000Z",
-        "updatedAt": "2017-06-16T19:57:13.000Z"
-},
+        "id": 1,
+        "createdAt": "2017-06-16T20:26:40.000Z",
+        "updatedAt": "2017-06-16T20:26:40.000Z"
+    },
 {
-        "tattooId": 2,
+        "tattooId": {
+            "id": 2,
+            "dimensionsX": 3,
+            "dimensionsY": 4,
+            "image": url/image.jpg,
+            "name": "tattoooooo",
+            "publicate": false,
+            "votes": null,
+            "createdAt": "2017-06-16T20:25:55.000Z",
+            "updatedAt": "2017-06-16T20:25:55.000Z",
+            "element": 1,
+            "partbody": 2,
+            "style": 4,
+            "artistId": 2,
+            "freelancerId": null
+        },
         "userId": 1,
-        "id": 2,
-        "createdAt": "2017-06-16T19:57:13.000Z",
-        "updatedAt": "2017-06-16T19:57:13.000Z"
-}]
+        "id": 3,
+        "createdAt": "2017-06-16T20:26:40.000Z",
+        "updatedAt": "2017-06-16T20:26:40.000Z"
+    }
+]
 ```
 ### Remove Favorite Tattoo
 To remove a favorite tattoo you have to send a DELETE request to:
