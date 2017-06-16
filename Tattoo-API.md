@@ -14,7 +14,9 @@ where you have to send the header Autorization and values ​​that are specifi
 tattooId: <integer> **required**
 ```
 The response will be:
-{"message": "favorite is added"}
 
+```
+{"message": "favorite is added"}
+```
 
 
