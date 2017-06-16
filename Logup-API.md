@@ -33,7 +33,7 @@ Styles array have contain:
 
 The response will be a Token for example:
 
-`{token: <token>}`
+`{"token": <token>}`
 
 
 
