@@ -27,7 +27,7 @@ Now it's time to create a new user to log into the database without using the su
 CREATE USER 'username'@'localhost' IDENTIFIED BY 'some_password';
 GRANT ALL PRIVILEGES ON * . * TO 'username'@'localhost';
 FLUSH PRIVILEGES;
-CREATE DATABASE latatuadora_core CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE latatuadora_core;
 ```
 
 
@@ -49,10 +49,20 @@ nvm install 7.5
 
 To install the latest stable release of sails, you will need to run:
 ```
-sudo npm install sails -g
+ npm install sails -g
 ```
-For install node depencencies you need to run:
+Clone the repositori and install node depencencies with command:
 
 ```
 npm install
+```
+# Install Forever
+For install forever you need to run:
+```
+ npm install forever -g
+```
+
+For deploy project run:
+```
+ forever start app.js
 ```
