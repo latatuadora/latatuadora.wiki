@@ -63,7 +63,7 @@ The response will be an array like this:
             "artistId": 1
         },
         "userId": 1,
-        "id": 1,
+        "id": 2,
         "createdAt": "2017-06-16T20:14:03.000Z",
         "updatedAt": "2017-06-16T20:14:03.000Z"
     }]
