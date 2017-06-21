@@ -7,6 +7,106 @@ To get  **all Flash** you have to send a GET request to:
 The response will be an Array, an example of response is:
 
 ```
+[
+  {
+    "elementId": [
+      {
+        "flashId": 1,
+        "element": 2,
+        "id": 11,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "styleId": [
+      {
+        "flashId": 1,
+        "style": 2,
+        "id": 1,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 1,
+        "style": 1,
+        "id": 3,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 1,
+        "style": 7,
+        "id": 14,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "sizeId": {
+      "description": "large",
+      "id": 3,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "realImageUrl": "../images/realImg.jpg",
+    "sellImageUrl": "../images/sellImg.jpg",
+    "amount": 250,
+    "significant": "mock signicant",
+    "copyrigth": true,
+    "sell": false,
+    "id": 1,
+    "createdAt": null,
+    "updatedAt": null
+  },
+  {
+    "elementId": [
+      {
+        "flashId": 2,
+        "element": 8,
+        "id": 7,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 2,
+        "element": 1,
+        "id": 14,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "styleId": [
+      {
+        "flashId": 2,
+        "style": 9,
+        "id": 13,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 2,
+        "style": 4,
+        "id": 18,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "sizeId": {
+      "description": "medium",
+      "id": 2,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "realImageUrl": "../images/realImg.jpg",
+    "sellImageUrl": "../images/sellImg.jpg",
+    "amount": 300,
+    "significant": "mock signicant",
+    "copyrigth": true,
+    "sell": false,
+    "id": 2,
+    "createdAt": null,
+    "updatedAt": null
+  }
+]
 ```
 
 ## Get flash Filters
