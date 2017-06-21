@@ -88,9 +88,12 @@ If you want to limit the number of elements you will receive you have to send a 
  
  If you want to paginate your request you have to send a query string with the following parameters:
   ```
- skip integer, *required*
- page integer, *required*
+ skip integer, **required**
+ page integer, **required**
   ```
+
+ Where skip is the number of items you will receive per page, and page is the numer of page that you request.
+
  ### Sintax Example
 
  ```
