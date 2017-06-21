@@ -75,6 +75,27 @@ The response will be an Array, an example of response is:
   }
 ]
 ```
+
+## Get Tattoo Filters
+
+If you want to filter your request you have 3 filters: By style, by element, by bodypart and you can combine filters.
+
+To apply filters to send a GET request to  ``` /tattoo``` whith a query string with following parameters:
+
+- ```style``` : Integer
+- ```element``` : Integer
+- ```bodypart``` : Integer
+
+
+Where style is the id of the style you want to filter, element is the id of the element you want to filter and bodypart is the id of the bodypart you want to filter.
+
+ ### Sintax Example
+
+ ```
+ /tattoo?style=2&elemtnt=8&bodypart=11
+ ``` 
+
+
 ## Pagination and Limit
 
 If you want to limit the number of elements you will receive you have to send a query string with ```skip``` paramater 
@@ -98,9 +119,6 @@ If you want to limit the number of elements you will receive you have to send a 
  ```
  /tattoo?skip=2&page=2
  ```
-## Get Tattoo Filters
-
-If you want to filter 
 
 ## Favorites
 
