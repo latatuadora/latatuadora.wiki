@@ -1,6 +1,6 @@
 # Tattoo API
 ## Get Tattos
-To get all tattoos you have to send a GET request to:
+To get **all Tattoos ** you have to send a GET request to:
  
 ```
     /tattoo
