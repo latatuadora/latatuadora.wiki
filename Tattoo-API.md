@@ -77,7 +77,7 @@ The response will be an Array, an example of response is:
 ```
 ## Pagination and Limit
 
-If you want to limit the number of elements you will receive you have to send a query string
+If you want to limit the number of elements you will receive you have to send a query string with ```skip``` paramater 
 
  ### Sintax Example
 
@@ -87,10 +87,9 @@ If you want to limit the number of elements you will receive you have to send a 
  Default limit is 6.
  
  If you want to paginate your request you have to send a query string with the following parameters:
-  ```
- skip integer, **required**
- page integer, **required**
-  ```
+
+- ```skip``` : Integer, **required**
+- ```page``` : Integer, **required**
 
  Where skip is the number of items you will receive per page, and page is the numer of page that you request.
 
