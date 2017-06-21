@@ -75,6 +75,20 @@ The response will be an Array, an example of response is:
   }
 ]
 ```
+## Pagination and Limit
+
+If you want to limit the number of elements you will receive you have to send a query string
+
+### Sintax
+
+```
+/tattoo?skpi=<integer>
+```
+default limit is 6.
+  
+## Get Tattoo Filters
+
+If you want to filter 
 
 ## Favorites
 
