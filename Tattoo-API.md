@@ -79,13 +79,23 @@ The response will be an Array, an example of response is:
 
 If you want to limit the number of elements you will receive you have to send a query string
 
-### Sintax
+ ### Sintax Example
 
-```
-/tattoo?skpi=<integer>
-```
-default limit is 6.
-  
+ ```
+ /tattoo?skpi=<integer>
+ ``` 
+ Default limit is 6.
+ 
+ If you want to paginate your request you have to send a query string with the following parameters:
+  ```
+ skip integer, *required*
+ page integer, *required*
+  ```
+ ### Sintax Example
+
+ ```
+ /tattoo?skip=2&page=2
+ ```
 ## Get Tattoo Filters
 
 If you want to filter 
