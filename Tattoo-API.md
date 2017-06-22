@@ -92,7 +92,7 @@ Where style is the id of the style you want to filter, element is the id of the 
  ### Sintax Example
 
  ```
- /tattoo?style=2&elemtnt=8&bodypart=11
+ /tattoo?style=2&element=8&bodypart=11
  ``` 
 
 
