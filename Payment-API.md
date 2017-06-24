@@ -3,9 +3,38 @@
 Through the api of payment you can request charges for purchases of flashes <or memberships> according to the method of payment that the client chooses. There are 3 payment methods,Conekta, PayPal and Compropago which are described below your use of each one.
 
 ## Conekta
+
 With conekta you can apply for credit or debit card charges. 
 
 ## PayPal
 
+send to: '/paypal' to request a charge where you have to send the values ​​that are specified below:
 
-##ComproPago
+{
+ 
+}
+
+If payment was authorized the request will be
+{
+
+}
+
+If payment was canceled
+{
+	{"message": "payment canceled"}
+}
+## ComproPago
+
+send to: '/compropago' to request a charge where you have to send the values ​​that are specified below:
+
+ -itemId: <integer>, *required*     --- Id of the item to be purchased,
+ -itemType: <integer>,  *required*  --- Id of the type of item to be purchased,
+ -payment_type <string>, *required* --- Place where the user requests to pay,
+ -token: <token>, *required*        --- User token
+
+The response will be
+{
+  status: <string> --- Payment status,
+  instruction: <array> --- Instructions for payment,
+  item: <string>      --- Item purchased
+}
