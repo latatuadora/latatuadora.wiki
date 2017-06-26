@@ -1,4 +1,6 @@
-# Flash API## Get Flash
+# Flash API
+
+## Get Flash
 To get  **all Flash** you have to send a GET request to:
  
 ```
