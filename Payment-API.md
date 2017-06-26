@@ -34,6 +34,7 @@ If payment was canceled
 
 send to: '/compropago' to request a charge where you have to send the values ​​that are specified below:
 
+
  -itemId: <integer>, *required*     --- Id of the item to be purchased,
  -itemType: <integer>,  *required*  --- Id of the type of item to be purchased,
  -payment_type <string>, *required* --- Place where the user requests to pay,
