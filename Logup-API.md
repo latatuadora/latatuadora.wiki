@@ -43,11 +43,13 @@ An example to register a new studio:
 	"shedule":[{"dayId": 1, "start": 8, "end": 15 }, {"dayId": 2, "start": 8, "end": 15 }, {"dayId": 3, "start": 8, "end": 15 }],
 	"styles": [{"styleId": 1}, {"styleId": 2}],
 	"form": "studio",
-	"name": "tatattoo",
-	"email": "email@email.com",
+	"name": "Studio-Test",
+	"email": "userr@latatuadora.com",
 	"password": "password",
 	"state": "CDMX",
-	"suburb": "centro",
-	"town": "cuahutemoc"
-} 
+	"suburb": "Roma",
+	"town": "Cuahutemoc",
+	"street": "Chapultepec",
+	"zc": "07000"
+}
 ```
