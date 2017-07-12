@@ -18,8 +18,7 @@ If the buyer uses a new card the following fields will be required (in addition 
 - conektaTokenId: String, **required**  --- Token that generates the Conekta API
 
 
-To generate the token in the frontend it is necessary to implement the API of conekta
-
+*To generate the token in the frontend it is necessary to implement the API of conekta*
 
 
 
@@ -27,6 +26,7 @@ To generate the token in the frontend it is necessary to implement the API of co
 
 send to: '/paypal' to request a charge where you have to send the values ​​that are specified below:
 
+If the buyer uses a new card the following fields will be required, in addition to the previous ones
 {
 - itemId: <integer>, **required**     --- Id of the item to be purchased,
 - itemType: <integer>,  **required**  --- Id of the type of item to be purchased (flash, leads, membership),
