@@ -162,7 +162,7 @@ To add a new favorite you have to send a POST request to:
 ```
     /flashfav
 ```
-where you have to send the [Header Autorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
+where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
 
 ```flashId: <integer> ``` **required**
 
@@ -178,7 +178,7 @@ To get a favorites Flashs by User you have to send a Get request to:
 ```
     /flashfav
 ```
-where you have to send the [Header Autorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token)
+where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token)
 
 The response will be an array like this:
 
@@ -228,7 +228,7 @@ To remove a favorite flash you have to send a DELETE request to:
 ```
     /flashfav
 ```
-where you have to send the [Header Autorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
+where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
 
 ```flashId: <integer> ``` **required**
 
