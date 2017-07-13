@@ -21,7 +21,7 @@ An example of the response will be:
     "id": 1
 }
 ```
-# Delete Image
+# Remove Image
 Only Studio user can Remove images to Carrousel.
 For remove an Image you have to send a DELETE request to:
 
