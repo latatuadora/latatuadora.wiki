@@ -10,7 +10,7 @@ To request a charge through Conekta you have to send a POST request to '/conekta
 
 
 - itemId: Integer, **required**     --- Id of the item to be purchased,
-- itemType: <integer>,  *required*  --- Id of the type of item to be purchased based on the 
+- itemType: Integer,  *required*  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
 - cardname: String, **required**      --- Name in the card,
 - conektaTokenId: String, **required**  --- Token that generates the Conekta API
@@ -28,7 +28,7 @@ Example of implementation of Conekta on the Frontend: [Conekta Front Example](ht
 send to: '/paypal' to request a charge where you have to send the values ​​that are specified below:
 
 - itemId: Integer, *     --- Id of the item to be purchased,
-- itemType: <integer>,  *required*  --- Id of the type of item to be purchased based on the 
+- itemType: Integer,  *required*  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
 
 _*If you are going to buy a flash the itemType is required_
@@ -79,8 +79,8 @@ If payment was canceled
 send to: '/compropago' to request a charge where you have to send the values ​​that are specified below:
 
 
- - itemId: <integer>, *required*     --- Id of the item to be purchased,
- - itemType: <integer>,  *required*  --- Id of the type of item to be purchased based on the 
+ - itemId: Integer, *required*     --- Id of the item to be purchased,
+ - itemType: Integer,  *required*  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
  - payment_type <string>, *required* --- Place where the user requests to pay
 
