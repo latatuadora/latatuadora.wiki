@@ -5,7 +5,7 @@ Only Studio user can Add images to Carrousel.
 For add an Image to Carrousel you have to send a POST request to:
 
 ```
-    /carrousell
+    /carrousel
 ```
 where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and the followig values:
 
@@ -21,3 +21,11 @@ An example of the response will be:
     "id": 1
 }
 ```
+# Delete Image
+Only Studio user can Remove images to Carrousel.
+For remove an Image you have to send a DELETE request to:
+
+```
+    /carrousel/:id
+```
+Where ```id``` is the unique id of the image you want to delete and you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token)
