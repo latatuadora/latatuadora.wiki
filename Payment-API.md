@@ -1,6 +1,6 @@
 # Payment API
 
-Through the api of payment you can request charges for purchases of flashes <or memberships> according to the method of payment that the client chooses. There are 3 payment methods,Conekta, PayPal and Compropago which are described below your use of each one.
+Through the api of payment you can request charges for purchases of flashes <or memberships> according to the method of payment that the client chooses. There are 3 payment methods, [Conekta](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#conekta), [PayPal](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#paypal) and [Compropago](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#compropago) which are described below your use of each one.
 
 ## Conekta
 
