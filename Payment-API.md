@@ -27,13 +27,10 @@ Example of implementation of Conekta on the Frontend: [Conekta Front Example](ht
 
 send to: '/paypal' to request a charge where you have to send the values ​​that are specified below:
 
-```js
-{
 - itemId: Integer, *     --- Id of the item to be purchased,
 - itemType: <integer>,  *required*  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
-}
-```
+
 _*If you are going to buy a flash the itemType is required_
 
 If payment was authorized the request example will be:
