@@ -8,14 +8,11 @@ With conekta you can apply for credit or debit card charges.
 
 To request a charge through Conekta you have to send a POST request to '/conekta' where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
 
-
-If the buyer has already registered a card, only the following fields are required:
 - itemId: <integer>, **required**     --- Id of the item to be purchased,
-- itemType: <integer>,  **required**  --- Id of the type of item to be purchased (flash, leads, membership)
-
-If the buyer uses a new card the following fields will be required (in addition to the previous ones):
+- itemType: <integer>,  --- Id of the type of item to be purchased (flash, leads, membership),
 - cardname: String, **required**      --- Name in the card,
 - conektaTokenId: String, **required**  --- Token that generates the Conekta API
+
 
 
 *To generate the token in the frontend it is necessary to implement the API of conekta*
