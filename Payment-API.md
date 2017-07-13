@@ -26,14 +26,16 @@ Example of implementation of Conekta on the Frontend: [Conekta Front Example](ht
 
 send to: '/paypal' to request a charge where you have to send the values ​​that are specified below:
 
-
+```js
 {
 - itemId: Integer, *     --- Id of the item to be purchased,
 - itemType: Integer,  **required**  --- Id of the type of item to be purchased (flash, leads, membership),
 }
+```
 _*If you are going to buy a flash the itemType is required_
 
 If payment was authorized the request example will be
+```js
 {
   "message": "Paid",
   "amount": {
@@ -52,11 +54,13 @@ If payment was authorized the request example will be
     }
   ]
 }
-
+```
 If payment was canceled
+```js
 {
     {"message": "payment canceled"}
 }
+```
 ## ComproPago
 
 send to: '/compropago' to request a charge where you have to send the values ​​that are specified below:
@@ -67,8 +71,10 @@ send to: '/compropago' to request a charge where you have to send the values ​
  - payment_type <string>, *required* --- Place where the user requests to pay
 
 The response will be
+```js
 {
   status: <string> --- Payment status,
   instruction: <array> --- Instructions for payment,
   item: <string>      --- Item purchased
 }
+```
