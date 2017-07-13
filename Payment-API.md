@@ -26,20 +26,36 @@ Example of implementation of Conekta on the Frontend: [Conekta Front Example](ht
 
 send to: '/paypal' to request a charge where you have to send the values ​​that are specified below:
 
-If the buyer uses a new card the following fields will be required, in addition to the previous ones
+
 {
-- itemId: <integer>, **required**     --- Id of the item to be purchased,
-- itemType: <integer>,  **required**  --- Id of the type of item to be purchased (flash, leads, membership),
+- itemId: Integer, *     --- Id of the item to be purchased,
+- itemType: Integer,  **required**  --- Id of the type of item to be purchased (flash, leads, membership),
 }
+_*If you are going to buy a flash the itemType is required_
 
-If payment was authorized the request will be
+If payment was authorized the request example will be
 {
-
+  "message": "Paid",
+  "amount": {
+    "total": "300.00",
+    "currency": "MXN",
+    "details": {}
+  },
+  "items": [
+    {
+      "name": "flash-2",
+      "sku": "2",
+      "description": "mylife",
+      "price": "300.00",
+      "currency": "MXN",
+      "quantity": 1
+    }
+  ]
 }
 
 If payment was canceled
 {
-	{"message": "payment canceled"}
+    {"message": "payment canceled"}
 }
 ## ComproPago
 
