@@ -34,7 +34,8 @@ send to: '/paypal' to request a charge where you have to send the values ​​t
 ```
 _*If you are going to buy a flash the itemType is required_
 
-If payment was authorized the request example will be
+If payment was authorized the request example will be:
+- For Flash
 ```js
 {
   "message": "Paid",
@@ -53,6 +54,19 @@ If payment was authorized the request example will be
       "quantity": 1
     }
   ]
+}
+```
+- For Memberships
+```js
+{
+  "purchaseId": "EC-6E658664266899935",
+  "reference": 1,
+  "id": 3,
+  "createdAt": "2017-07-13T23:23:23.000Z",
+  "updatedAt": "2017-07-13T23:24:02.000Z",
+  "user": 19,
+  "status": 2,
+  "itemType": 2
 }
 ```
 If payment was canceled
