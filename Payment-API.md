@@ -70,7 +70,8 @@ send to: '/compropago' to request a charge where you have to send the values ​
  - itemType: <integer>,  *required*  --- Id of the type of item to be purchased,
  - payment_type <string>, *required* --- Place where the user requests to pay
 
-The response will be
+The response will be:
+
 ```js
 {
   status: <string> --- Payment status,
