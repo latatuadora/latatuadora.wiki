@@ -81,7 +81,7 @@ send to: '/compropago' to request a charge where you have to send the values ​
 
 
  - itemId: <integer>, *required*     --- Id of the item to be purchased,
- - [ItemType](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemType): <integer>,  *required*  --- Id of the type of item to be purchased,
+ - [ItemType](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants): <integer>,  *required*  --- Id of the type of item to be purchased,
  - payment_type <string>, *required* --- Place where the user requests to pay
 
 The response will be:
