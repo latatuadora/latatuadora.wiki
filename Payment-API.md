@@ -95,3 +95,8 @@ The response will be:
 ```
 
 # itemType Constants
+
+- 1: "Flash",
+- 2: "StudioMembership", 
+- 3: "FreelanceMembership",
+- 4: "Leads" ##To DO
