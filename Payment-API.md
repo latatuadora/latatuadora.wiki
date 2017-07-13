@@ -10,7 +10,8 @@ To request a charge through Conekta you have to send a POST request to '/conekta
 
 
 - itemId: Integer, **required**     --- Id of the item to be purchased,
-- itemType: Integer *  --- Id of the type of item to be purchased (flash),
+- itemType: <integer>,  *required*  --- Id of the type of item to be purchased based on the 
+[itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
 - cardname: String, **required**      --- Name in the card,
 - conektaTokenId: String, **required**  --- Token that generates the Conekta API
 
@@ -29,7 +30,8 @@ send to: '/paypal' to request a charge where you have to send the values ​​t
 ```js
 {
 - itemId: Integer, *     --- Id of the item to be purchased,
-- itemType: Integer,  **required**  --- Id of the type of item to be purchased (flash, leads, membership),
+- itemType: <integer>,  *required*  --- Id of the type of item to be purchased based on the 
+[itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
 }
 ```
 _*If you are going to buy a flash the itemType is required_
@@ -81,7 +83,8 @@ send to: '/compropago' to request a charge where you have to send the values ​
 
 
  - itemId: <integer>, *required*     --- Id of the item to be purchased,
- - [ItemType](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants): <integer>,  *required*  --- Id of the type of item to be purchased,
+ - itemType: <integer>,  *required*  --- Id of the type of item to be purchased based on the 
+[itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
  - payment_type <string>, *required* --- Place where the user requests to pay
 
 The response will be:
