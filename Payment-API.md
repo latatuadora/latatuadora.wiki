@@ -15,7 +15,7 @@ To request a charge through Conekta you have to send a POST request to '/conekta
 - conektaTokenId: String, **required**  --- Token that generates the Conekta API
 
 
-_If you are going to buy a flash the itemType is required_
+_*If you are going to buy a flash the itemType is required_
 
 
 *To generate the token in the frontend it is necessary to implement the API of conekta*
