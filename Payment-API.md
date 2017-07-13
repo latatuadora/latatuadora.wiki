@@ -10,7 +10,7 @@ To request a charge through Conekta you have to send a POST request to '/conekta
 
 
 - itemId: <integer>, **required**     --- Id of the item to be purchased,
-- itemType: <integer> *  --- Id of the type of item to be purchased (flash, leads, membership),
+- itemType: <integer> *  --- Id of the type of item to be purchased (flash),
 - cardname: String, **required**      --- Name in the card,
 - conektaTokenId: String, **required**  --- Token that generates the Conekta API
 
