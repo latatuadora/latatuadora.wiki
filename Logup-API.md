@@ -20,6 +20,8 @@ where you have to send the values ​​that are specified below:
 - ```suburb```: String
 - ```state```: String
 - ```zones```: Array
+- ```about```: String
+
 
 
 Shedule array have contain:
