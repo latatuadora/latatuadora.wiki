@@ -111,7 +111,7 @@ The response will be:
 ```
 {
     "points": "[
-{\"internal_name\":\"SEVEN_ELEVEN\",\"availability\":\"08:00 hrs - 20:00 hrs\",\"name\":\"7Eleven\",\"rank\":1,\"transaction_limit\":18000,\"commission\":8,\"is_active\":true,\"store_image\":\"seven.png\",\"image_small\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/label-SEVEN_ELEVEN.png\",\"image_medium\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/receipt-seven-medium.png\",\"image_large\":null},{\"internal_name\":\"OXXO\",\"availability\":\"08:00 hrs - 20:00 hrs\",\"name\":\"Oxxo\",\"rank\":2,\"transaction_limit\":19000,\"commission\":9,\"is_active\":true,\"store_image\":\"oxxo.png\",\"image_small\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/label-OXXO.png\",\"image_medium\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/receipt-oxxo-medium.png\",\"image_large\":null}]"
+{\"in### itemType Constantsternal_name\":\"SEVEN_ELEVEN\",\"availability\":\"08:00 hrs - 20:00 hrs\",\"name\":\"7Eleven\",\"rank\":1,\"transaction_limit\":18000,\"commission\":8,\"is_active\":true,\"store_image\":\"seven.png\",\"image_small\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/label-SEVEN_ELEVEN.png\",\"image_medium\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/receipt-seven-medium.png\",\"image_large\":null},{\"internal_name\":\"OXXO\",\"availability\":\"08:00 hrs - 20:00 hrs\",\"name\":\"Oxxo\",\"rank\":2,\"transaction_limit\":19000,\"commission\":9,\"is_active\":true,\"store_image\":\"oxxo.png\",\"image_small\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/label-OXXO.png\",\"image_medium\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/receipt-oxxo-medium.png\",\"image_large\":null}]"
 }
 ```
 ### Request Charges
@@ -125,13 +125,13 @@ send to: '/compropago' to request a charge where you have to send the values ​
 
 The response will be:
 
-```js
+```
 {
   status: <string> --- Payment status,
   instruction: <array> --- Instructions for payment,
   item: <string>      --- Item purchased
 }
-
+```
 
 ### itemType Constants
 
