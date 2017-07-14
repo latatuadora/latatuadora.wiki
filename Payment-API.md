@@ -97,7 +97,7 @@ The response will be:
   item: <string>      --- Item purchased
 }
 - ```price``` : Float
-
+```
 
 Where price is the amount of the item you want to pay.
 
