@@ -113,7 +113,7 @@ The response will be an Array, an example of response is:
 
 ## Get flash Filters
 
-If you want to filter your request you have 3 filters: By style, by element and you can combine filters.
+If you want to filter your request you have 2 filters: By style and by element and you can combine filters.
 
 To apply filters to send a GET request to  ``` /flash``` whith a query string with following parameters:
 
