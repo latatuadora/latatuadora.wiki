@@ -19,6 +19,7 @@ where you have to send the values ​​that are specified below:
 - ```town```: String
 - ```suburb```: String
 - ```state```: String
+- ```zones```: Array
 
 
 Shedule array have contain:
@@ -31,13 +32,16 @@ Styles array have contain:
 
 - ```styleId``` : integer, **required**
 
+Zones Array have contain:
+- ```name```: String, **required**
+
 The response will be a Token for example:
 
 `{"token": <token>}`
 
 
 
-An example to register a new studio:
+An example to register a new Studio:
 ```js
 {
 	"shedule":[{"dayId": 1, "start": 8, "end": 15 }, {"dayId": 2, "start": 8, "end": 15 }, {"dayId": 3, "start": 8, "end": 15 }],
