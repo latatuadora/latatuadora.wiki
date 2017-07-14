@@ -17,11 +17,12 @@ where you have to send the  [Header X-Authorization](https://github.com/amorenoh
 - realImage: File      --- Real Tattoo Image, 
 - sellImage: File      --- Sell Tattoo Image
 
-styleId Array have contain:
+**styleId** Array have contain:
 - style, Integer ---Style ID
 
-elementId Array have contain:
-- style, Integer ---Element ID
+**elementId** Array have contain:
+- element, Integer ---Element ID
+
 An example of request:
 ```js
 {
