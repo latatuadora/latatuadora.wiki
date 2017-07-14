@@ -38,7 +38,7 @@ The response will be a Token for example:
 
 
 An example to register a new studio:
-```
+```js
 {
 	"shedule":[{"dayId": 1, "start": 8, "end": 15 }, {"dayId": 2, "start": 8, "end": 15 }, {"dayId": 3, "start": 8, "end": 15 }],
 	"styles": [{"styleId": 1}, {"styleId": 2}],
@@ -51,5 +51,26 @@ An example to register a new studio:
 	"town": "Cuahutemoc",
 	"street": "Chapultepec",
 	"zc": "07000"
+}
+```
+An example to register a new Freelancer
+```js
+{
+	"form": "freelancer",
+	"name": "Studio-Test",
+	"email": "stusdio@latatuadora.com",
+	"password": "password",
+	"telephone": "55555555",
+	"about": "Hola soy un Freelancer",
+	"zones": [{"name": "centro"}, {"name": "Roma"}]
+}
+```
+An example to register a new User
+```js
+{
+	"form": "user",
+	"name": "Studio-Test",
+	"email": "stusdio@latatuadora.com",
+	"password": "password"
 }
 ```
