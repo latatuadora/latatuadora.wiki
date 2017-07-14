@@ -6,3 +6,6 @@ To create a new membership you have to send POST request to `/membership` where 
 - description: String **required** ---, 
 - name: String **required** ---, 
 - amount: Float **required** ---
+
+> Membership is automatically created and activated at Conekta and PayPal
+
