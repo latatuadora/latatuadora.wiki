@@ -66,7 +66,7 @@ To get  **all Flash** you have to send a GET request to:
 ```
 The response will be an Array, an example of response is:
 
-```
+```js
 [
   {
     "elementId": [
@@ -226,7 +226,7 @@ where you have to send the [Header X-Authorization](https://github.com/amorenoh9
 
 The response will be:
 
-```
+```js
 {"message": "favorite is added"}
 ```
 
@@ -240,7 +240,7 @@ where you have to send the [Header X-Authorization](https://github.com/amorenoh9
 
 The response will be an array like this:
 
-```
+```js
 [{
         "flashId": {
             "realImageUrl": url/imge.jpg,
@@ -292,6 +292,6 @@ where you have to send the [Header X-Authorization](https://github.com/amorenoh9
 
 The response will be:
 
-```
+```js
 {"message": "favorite is removed"}
 ```
