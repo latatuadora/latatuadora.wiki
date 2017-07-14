@@ -25,9 +25,9 @@ elementId Array have contain:
 An example of request:
 ```js
 {
-	"amount":1,
+	"amount":150,
 	"sizeId":2,
-	"significant":3,
+	"significant": "Mock New Flash",
 	"artistId":1,
 	"styleId": [
 			{"style": 1},
@@ -43,47 +43,17 @@ An example of request:
 An example of response will be:
 ```js
 {
-  "elementId": [
-    {
-      "flashId": 17,
-      "element": 10,
-      "id": 13,
-      "createdAt": "2017-07-14T21:27:10.000Z",
-      "updatedAt": "2017-07-14T21:27:10.000Z"
-    },
-    {
-      "flashId": 17,
-      "element": 11,
-      "id": 14,
-      "createdAt": "2017-07-14T21:27:10.000Z",
-      "updatedAt": "2017-07-14T21:27:10.000Z"
-    }
-  ],
-  "styleId": [
-    {
-      "flashId": 17,
-      "style": 12,
-      "id": 9,
-      "createdAt": "2017-07-14T21:27:10.000Z",
-      "updatedAt": "2017-07-14T21:27:10.000Z"
-    },
-    {
-      "flashId": 17,
-      "style": 55,
-      "id": 10,
-      "createdAt": "2017-07-14T21:27:10.000Z",
-      "updatedAt": "2017-07-14T21:27:10.000Z"
-    }
-  ],
-  "realImageUrl": null,
-  "sellImageUrl": null,
-  "amount": 1,
-  "significant": "3",
-  "copyrigth": true,
-  "sell": false,
-  "id": 17,
-  "createdAt": "2017-07-14T21:27:10.000Z",
-  "updatedAt": "2017-07-14T21:27:10.000Z"
+    "amount": 150,
+    "sizeId": 2,
+    "significant": "Mock New Flash",
+    "artistId": 1,
+    "copyrigth": true,
+    "sell": false,
+    "createdAt": "2017-07-14T21:32:58.000Z",
+    "updatedAt": "2017-07-14T21:32:58.000Z",
+    "id": 18,
+    "realImageUrl": null,
+    "sellImageUrl": null
 }
 ``` 
 
