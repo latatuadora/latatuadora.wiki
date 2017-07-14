@@ -104,7 +104,7 @@ send to: '/compropago' to request a charge where you have to send the values ​
  - itemId: Integer, **required**     --- Id of the item to be purchased,
  - itemType: Integer,  **required**  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
- - payment_type <string>, **required** --- Place where the user requests to pay
+ - payment_type <string>, **required** --- Place where the user requests to pay, based on the [ComproPago Options](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#compropago-options)
 
 The response will be:
 
