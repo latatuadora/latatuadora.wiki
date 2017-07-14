@@ -117,7 +117,7 @@ The response will be:
   item: <string>      --- Item purchased
 }
 
-## itemType Constants
+### itemType Constants
 
 - 1: "Flash",
 - 2: "StudioMembership", 
