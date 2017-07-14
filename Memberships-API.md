@@ -1,1 +1,8 @@
 # Memberships API
+## Create Membership
+
+To create a new membership you have to send POST request to `/membership` where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
+
+- description: String **required** ---, 
+- name: String **required** ---, 
+- amount: Float **required** ---
