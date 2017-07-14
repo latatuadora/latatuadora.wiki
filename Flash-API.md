@@ -7,15 +7,15 @@ To create a new Tattoo you have to send a POST request to:
 ```
 where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and the followin values:
 
-- amount: Float        --- Flash Price,
-- sizeId: Integer      --- Size ID,
-- significant: String  --- PartBody ID, 
-- artistId: Integer    --- Artist ID,
-- styleId: Array       --- Array Style IDs,
-- elementId: Array     --- Array Element IDs,
-- artistId: Integer    --- Tattoo Artist ID,
-- realImage: File      --- Real Tattoo Image, 
-- sellImage: File      --- Sell Tattoo Image
+- ```amount```: Float        --- Flash Price,
+- ```sizeId```: Integer      --- Size ID,
+- ```significant```: String  --- PartBody ID, 
+- ```artistId```: Integer    --- Artist ID,
+- ```styleId```: Array       --- Array Style IDs,
+- ```elementId```: Array     --- Array Element IDs,
+- ```artistId```: Integer    --- Tattoo Artist ID,
+- ```realImage```: File      --- Real Tattoo Image, 
+- ```sellImage```: File      --- Sell Tattoo Image
 
 **styleId** Array have contain:
 - style, Integer ---Style ID
@@ -222,7 +222,7 @@ To add a new favorite you have to send a POST request to:
 ```
 where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
 
-```flashId: <integer> ``` **required**
+- ```flashId: <integer> ``` **required**
 
 The response will be:
 
@@ -288,7 +288,7 @@ To remove a favorite flash you have to send a DELETE request to:
 ```
 where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
 
-```flashId: <integer> ``` **required**
+- ```flashId: <integer> ``` **required**
 
 The response will be:
 
