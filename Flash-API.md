@@ -1,4 +1,91 @@
 # Flash API
+## Create new Tatto
+_Only Studio and Freelancer can Create new Tattoos_ <br>
+To create a new Tattoo you have to send a POST request to:
+```
+/flash
+```
+where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and the followin values:
+
+- amount: Float        --- Flash Price,
+- sizeId: Integer      --- Size ID,
+- significant: String  --- PartBody ID, 
+- artistId: Integer    --- Artist ID,
+- styleId: Array       --- Array Style IDs,
+- elementId: Array     --- Array Element IDs,
+- artistId: Integer    --- Tattoo Artist ID,
+- realImage: File      --- Real Tattoo Image, 
+- sellImage: File      --- Sell Tattoo Image
+
+styleId Array have contain:
+- style, Integer ---Style ID
+
+elementId Array have contain:
+- style, Integer ---Element ID
+An example of request:
+```js
+{
+	"amount":1,
+	"sizeId":2,
+	"significant":3,
+	"artistId":1,
+	"styleId": [
+			{"style": 1},
+			{"style": 5}
+		],
+	"elementId":[
+		{"element": 7},
+                {"element": 4}
+	],
+	"copyrigth":"true"
+}
+```
+An example of response will be:
+```js
+{
+  "elementId": [
+    {
+      "flashId": 17,
+      "element": 10,
+      "id": 13,
+      "createdAt": "2017-07-14T21:27:10.000Z",
+      "updatedAt": "2017-07-14T21:27:10.000Z"
+    },
+    {
+      "flashId": 17,
+      "element": 11,
+      "id": 14,
+      "createdAt": "2017-07-14T21:27:10.000Z",
+      "updatedAt": "2017-07-14T21:27:10.000Z"
+    }
+  ],
+  "styleId": [
+    {
+      "flashId": 17,
+      "style": 12,
+      "id": 9,
+      "createdAt": "2017-07-14T21:27:10.000Z",
+      "updatedAt": "2017-07-14T21:27:10.000Z"
+    },
+    {
+      "flashId": 17,
+      "style": 55,
+      "id": 10,
+      "createdAt": "2017-07-14T21:27:10.000Z",
+      "updatedAt": "2017-07-14T21:27:10.000Z"
+    }
+  ],
+  "realImageUrl": null,
+  "sellImageUrl": null,
+  "amount": 1,
+  "significant": "3",
+  "copyrigth": true,
+  "sell": false,
+  "id": 17,
+  "createdAt": "2017-07-14T21:27:10.000Z",
+  "updatedAt": "2017-07-14T21:27:10.000Z"
+}
+``` 
 
 ## Get Flash
 To get  **all Flash** you have to send a GET request to:
