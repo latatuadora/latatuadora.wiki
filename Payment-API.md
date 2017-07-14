@@ -133,7 +133,7 @@ The response will be:
 }
 ```
 
-### itemType Constants
+# itemType Constants
 
 - 1: "Flash",
 - 2: "StudioMembership", 
