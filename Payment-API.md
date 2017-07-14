@@ -91,10 +91,13 @@ Where price is the amount of the item you want to pay.
  /compropagooptions?price=300
  ``` 
 The response will be:
+
+```
 {
     "points": "[
 {\"internal_name\":\"SEVEN_ELEVEN\",\"availability\":\"08:00 hrs - 20:00 hrs\",\"name\":\"7Eleven\",\"rank\":1,\"transaction_limit\":18000,\"commission\":8,\"is_active\":true,\"store_image\":\"seven.png\",\"image_small\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/label-SEVEN_ELEVEN.png\",\"image_medium\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/receipt-seven-medium.png\",\"image_large\":null},{\"internal_name\":\"OXXO\",\"availability\":\"08:00 hrs - 20:00 hrs\",\"name\":\"Oxxo\",\"rank\":2,\"transaction_limit\":19000,\"commission\":9,\"is_active\":true,\"store_image\":\"oxxo.png\",\"image_small\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/label-OXXO.png\",\"image_medium\":\"https://s3.amazonaws.com/compropago/assets/images/receipt/receipt-oxxo-medium.png\",\"image_large\":null}]"
 }
+```
 
 ### Request Charges
 send to: '/compropago' to request a charge where you have to send the values ​​that are specified below:
@@ -113,11 +116,6 @@ The response will be:
   instruction: <array> --- Instructions for payment,
   item: <string>      --- Item purchased
 }
-```
- 1: "Flash",
-        2: "StudioMembership", 
-        3: "FreelanceMembership",
-        4: "Leads"
 # itemType Constants
 
 - 1: "Flash",
