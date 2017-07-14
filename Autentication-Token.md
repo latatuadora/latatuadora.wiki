@@ -24,7 +24,7 @@ If the token is expired the status code will be 403 andthe response will be:
 If the token belongs to a type of user that is not allowed the requested action the status code will be 403 and the response will bee:
 
 ```
-"message": "This User Type not permitted to perform this action."
+{"message": "This User Type not permitted to perform this action."}
 ```
 
 If the header is not sent the status code will be 403 and the response will bee:
