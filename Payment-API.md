@@ -116,6 +116,7 @@ The response will be:
   instruction: <array> --- Instructions for payment,
   item: <string>      --- Item purchased
 }
+
 # itemType Constants
 
 - 1: "Flash",
