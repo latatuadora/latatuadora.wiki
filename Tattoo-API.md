@@ -1,4 +1,22 @@
 # Tattoo API
+
+## Create new Tatto
+_Only Studio and Freelancer can Create new Tattoos_
+To create a new Tattoo you have to send a POST request to:
+```
+/tattoo
+```
+where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and the followin values:
+
+- element: Integer   --- Element ID,
+- style: Integer     --- Style ID,
+- partbody: Integer  --- PartBody ID, 
+- dimensionsX: Float --- Tattoo dimensions X (cm),
+- dimensionsY: Float --- Tattoo dimensions Y (cm),
+- name: String       --- Tattoo Name,
+- artistId: Integer  --- Tattoo Artist ID,
+- image: File        --- Tattoo Image 
+
 ## Get Tattos
 To get  **all Tattoos** you have to send a GET request to:
  
