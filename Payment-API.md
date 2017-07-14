@@ -79,27 +79,10 @@ If payment was canceled
 
 
 To request a charge with compropago you need to know the places where you can pay according to the price of the product to be bought. To get those places you have to send a GET request to ``` /compropagooptions``` whith a query string with following parameters: 
-### Request Charges
-send to: '/compropago' to request a charge where you have to send the values ​​that are specified below:
 
-
- - ```itemId```: Integer, **required**     --- Id of the item to be purchased,
- - ```itemType```: Integer,  **required**  --- Id of the type of item to be purchased based on the 
-[itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
- - ```payment_type``` : String, **required** --- Place where the user requests to pay, based on the `internal_name` of [ComproPago Options](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#compropago-options)
-
-The response will be:
-
-```js
-{
-  status: <string> --- Payment status,
-  instruction: <array> --- Instructions for payment,
-  item: <string>      --- Item purchased
-}
 - ```price``` : Float
-```
 
-Where price is the amount of the item you want to pay.
+Where ```price``` is the amount of the item you want to pay.
 
  ### Sintax Example
 
@@ -127,9 +110,9 @@ The response will be:
 
 ```
 {
-  ```status```: String --- Payment status,
-  ```instruction```: Array --- Instructions for payment,
-  ```item```: String      --- Item purchased
+  status: <String> --- Payment status,
+  instruction: <Array> --- Instructions for payment,
+  item: <String>      --- Item purchased
 }
 ```
 
