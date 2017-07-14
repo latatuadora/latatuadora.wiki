@@ -1,7 +1,7 @@
 # Tattoo API
 
 ## Create new Tatto
-_Only Studio and Freelancer can Create new Tattoos_
+_Only Studio and Freelancer can Create new Tattoos_ <br>
 To create a new Tattoo you have to send a POST request to:
 ```
 /tattoo
