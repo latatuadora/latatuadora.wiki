@@ -9,11 +9,11 @@ With conekta you can apply for credit or debit card charges.
 To request a charge through Conekta you have to send a POST request to '/conekta' where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
 
 
-- itemId: Integer, **required**     --- Id of the item to be purchased,
-- itemType: Integer,  *required*  --- Id of the type of item to be purchased based on the 
+- ```itemId```: Integer, **required**     --- Id of the item to be purchased,
+- ```itemType```: Integer,  *required*  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
-- cardname: String, **required**      --- Name in the card,
-- conektaTokenId: String, **required**  --- Token that generates the Conekta API
+- ```cardname```: String, **required**      --- Name in the card,
+- ```conektaTokenId```: String, **required**  --- Token that generates the Conekta API
 
 
 _*If you are going to buy a flash the itemType is required_
@@ -27,8 +27,8 @@ Example of implementation of Conekta on the Frontend: [Conekta Front Example](ht
 
 send to: '/paypal' to request a charge where you have to send the values ​​that are specified below:
 
-- itemId: Integer, *     --- Id of the item to be purchased,
-- itemType: Integer,  **required**  --- Id of the type of item to be purchased based on the 
+- ```itemId```: Integer, *     --- Id of the item to be purchased,
+- ```itemType```: Integer,  **required**  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
 
 _*If you are going to buy a flash the itemType is required_
@@ -83,10 +83,10 @@ To request a charge with compropago you need to know the places where you can pa
 send to: '/compropago' to request a charge where you have to send the values ​​that are specified below:
 
 
- - itemId: Integer, **required**     --- Id of the item to be purchased,
- - itemType: Integer,  **required**  --- Id of the type of item to be purchased based on the 
+ - ```itemId```: Integer, **required**     --- Id of the item to be purchased,
+ - ```itemType```: Integer,  **required**  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
- - payment_type <string>, **required** --- Place where the user requests to pay, based on the `internal_name` of [ComproPago Options](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#compropago-options)
+ - ```payment_type``` : String, **required** --- Place where the user requests to pay, based on the `internal_name` of [ComproPago Options](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#compropago-options)
 
 The response will be:
 
@@ -118,18 +118,18 @@ The response will be:
 send to: '/compropago' to request a charge where you have to send the values ​​that are specified below:
 
 
- - itemId: Integer, **required**     --- Id of the item to be purchased,
- - itemType: Integer,  **required**  --- Id of the type of item to be purchased based on the 
+ - ```itemId```: Integer, **required**     --- Id of the item to be purchased,
+ - ```itemType```: Integer,  **required**  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
- - payment_type <string>, **required** --- Place where the user requests to pay, based on the `internal_name` of [ComproPago Options](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#compropago-options)
+ - ```payment_type```: String>, **required** --- Place where the user requests to pay, based on the `internal_name` of [ComproPago Options](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#compropago-options)
 
 The response will be:
 
 ```
 {
-  status: <string> --- Payment status,
-  instruction: <array> --- Instructions for payment,
-  item: <string>      --- Item purchased
+  ```status```: String --- Payment status,
+  ```instruction```: Array --- Instructions for payment,
+  ```item```: String      --- Item purchased
 }
 ```
 
