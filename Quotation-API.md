@@ -27,3 +27,14 @@ If you don't send a studioId the answer will be minAmount and maxAmount values f
 
 `{"minAmount": "300", "maxAmount": "500", "styletext":  "styetext"}`
 
+
+To update the status of the quote you have to send PUT request to
+
+`/quotation`
+
+Where you have to send the following value:
+
+- ```used```: boolean, **required**
+
+
+The default value is False.
