@@ -38,3 +38,32 @@ Where you have to send the following value:
 
 
 The default value is False.
+
+
+#Find Quotations by Studio
+
+To search for quotes by study you have to send a GET reques to
+```
+/quotation/studio
+```
+Where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token)
+
+
+A response example would be: 
+```js
+[
+    {
+        "styleId": 5,
+        "userId": 2,
+        "bodypartId": 5,
+        "studioId": 1,
+        "dimensionsX": 10,
+        "dimensionsY": 9,
+        "comments": "mock",
+        "used": false,
+        "id": 1,
+        "createdAt": "2017-07-17T20:45:33.000Z",
+        "updatedAt": "2017-07-17T20:45:33.000Z"
+    }
+]
+```
