@@ -4,7 +4,7 @@ To add a new favorite you have to send a POST request to:
 ```
     /studiofav
 ```
-where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
+where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 - ```studio: Integer ``` **required**  --- Favorite Studio ID
 
@@ -20,7 +20,7 @@ To get a favorites Studio by User you have to send a Get request to:
 ```
     /studiofav
 ```
-where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token)
+where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token)
 
 The response will be an array like this:
 
@@ -56,7 +56,7 @@ To remove a favorite flash you have to send a DELETE request to:
 ```
     /studiofav
 ```
-where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
+where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 - ```studio: Integer ``` **required**  ---Favorite Studio ID
 
