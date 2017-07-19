@@ -13,7 +13,7 @@ where you have to send the  [Header X-Authorization](https://github.com/amorenoh
 - ```artistId```: Integer    --- Artist ID,
 - ```styleId```: Array       --- Array Style IDs,
 - ```elementId```: Array     --- Array Element IDs,
-- ```artistId```: Integer    --- Tattoo Artist ID,
+- ```artist```: Integer    --- Tattoo Artist ID,
 - ```realImage```: File      --- Real Tattoo Image, 
 - ```sellImage```: File      --- Sell Tattoo Image
 
@@ -30,7 +30,7 @@ An example of request:
 	"sizeId":2,
 	"significant": "Mock New Flash",
 	"artistId":1,
-	"styleId": [
+	"style": [
 			{"style": 1},
 			{"style": 5}
 		],
@@ -47,7 +47,7 @@ An example of response will be:
     "amount": 150,
     "sizeId": 2,
     "significant": "Mock New Flash",
-    "artistId": 1,
+    "artist": 1,
     "copyrigth": true,
     "sell": false,
     "createdAt": "2017-07-14T21:32:58.000Z",
