@@ -236,8 +236,5 @@ For Approve tattoos you have to send a PUT request to:
 /tattoo/approve/:id
 ```
 Where ```id``` is the Tatto ID and you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and value ​​that are specified below:
-```
-{
-   ```publicate```: Boolean  ---True for Approve Tatto 
-}
-``` 
+  
+- ```publicate```: Boolean  ---True for Approve Tatto 
