@@ -14,7 +14,7 @@ where you have to send the  [Header X-Authorization](https://github.com/amorenoh
 - ```dimensionsX```: Float --- Tattoo dimensions X (cm),
 - ```dimensionsY```: Float --- Tattoo dimensions Y (cm),
 - ```name```: String       --- Tattoo Name,
-- ```artistId```: Integer  --- Tattoo Artist ID,
+- ```artist```: Integer  --- Tattoo Artist ID,
 - ```image```: File        --- Tattoo Image 
 
 ## Get Tattos
@@ -204,7 +204,7 @@ The response will be an array like this:
             "element": 1,
             "partbody": 2,
             "style": 4,
-            "artistId": 2,
+            "artist": 2,
             "freelancerId": null
         },
         "userId": 1,
