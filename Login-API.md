@@ -9,7 +9,7 @@ where you have to send the values ​​that are specified below:
 - ```email``` : String, **required**
 - ```password``` : String, **required**
 
-The response will be a [Token](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and an indentifier usertype for example:
+The response will be a [Authentication Token](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and an indentifier usertype for example:
 
 `{
    "token": <token>,
@@ -19,7 +19,7 @@ The response will be a [Token](https://github.com/amorenoh90/latatuadora/wiki/Au
 where `usertype` is the identifier of the type of user, based on userType constants:
 
 
-```
+```js
 userType:{
         admin: 1,
         user: 2,
