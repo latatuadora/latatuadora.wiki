@@ -2,7 +2,7 @@
 ## Create Membership
 Only Admin User can create Memberships
 
-To create a new membership you have to send POST request to `/membership` where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
+To create a new membership you have to send POST request to `/membership` where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 - ```description```: String **required** --- Membership description,
 - ```name```: String **required** --- Membership Name,
