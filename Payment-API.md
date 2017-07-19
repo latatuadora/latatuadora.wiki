@@ -6,7 +6,7 @@ Through the api of payment you can request charges for purchases of flashes <or 
 
 With conekta you can apply for credit or debit card charges. 
 
-To request a charge through Conekta you have to send a POST request to '/conekta' where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
+To request a charge through Conekta you have to send a POST request to ```/conekta``` where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 
 - ```itemId```: Integer, **required**     --- Id of the item to be purchased,
