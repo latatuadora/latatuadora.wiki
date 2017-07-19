@@ -37,7 +37,7 @@ Styles array have contain:
 Zones Array have contain:
 - ```name```: String, **required**
 
-The response will be a Token for example:
+The response will be a [Authentication Token](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) for example:
 
 `{"token": <token>}`
 
