@@ -31,7 +31,7 @@ send to: '/paypal' to request a charge where you have to send the values ​​t
 - ```itemType```: Integer,  **required**  --- Id of the type of item to be purchased based on the 
 [itemType constants](https://github.com/amorenoh90/latatuadora/wiki/Payment-API#itemtype-constants),
 
-_*If you are going to buy a flash the itemType is required_
+_*If you are going to buy a flash the itemId is required_
 
 If payment was authorized the request example will be:
 - For Flash
