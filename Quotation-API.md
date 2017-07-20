@@ -4,6 +4,8 @@ Through the quotation API you may obtain a tattoo quote by sending a POST reques
 
 `/quotation`
 
+>If you send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) the quote will be linked to the user that contains the token.
+
 where you have to send the values ​​that are specified below:
 
 - ```dimensionsX```: float, **required**
