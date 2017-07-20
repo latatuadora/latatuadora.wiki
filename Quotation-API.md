@@ -48,7 +48,7 @@ To search for quotes by study you have to send a GET reques to
 ```
 /quotation/studio
 ```
-Where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token)
+Where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token)
 
 
 A response example would be: 
