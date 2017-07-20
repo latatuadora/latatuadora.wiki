@@ -6,7 +6,7 @@ To create a new Tattoo you have to send a POST request to:
 ```
 /tattoo
 ```
-where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and the followin values:
+where you have to send the  [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and the followin values:
 
 - ```element```: Integer   --- Element ID,
 - ```style```: Integer     --- Style ID,
@@ -146,7 +146,7 @@ To add a new favorite you have to send a POST request to:
 ```
     /tattoofav
 ```
-where you have to send the [Header X-Autorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
+where you have to send the [Header X-Autorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 ```tattooId: <integer> ``` **required**
 
@@ -162,7 +162,7 @@ To get a favorites Tattoos by User you have to send a Get request to:
 ```
     /tattoofav
 ```
-where you have to send the [Header X-Autorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token)
+where you have to send the [Header X-Autorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token)
 
 The response will be an array like this:
 
@@ -220,7 +220,7 @@ To remove a favorite tattoo you have to send a DELETE request to:
 ```
     /tattoofav
 ```
-where you have to send the [Header X-Autorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and values ​​that are specified below:
+where you have to send the [Header X-Autorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 ```tattooId: <integer> ``` **required**
 
@@ -235,6 +235,6 @@ For Approve tattoos you have to send a PUT request to:
 ```
 /tattoo/approve/:id
 ```
-Where ```id``` is the Tatto ID and you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Autentication-Token) and value ​​that are specified below:
+Where ```id``` is the Tatto ID and you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and value ​​that are specified below:
   
 - ```publicate```: Boolean  ---True for Approve Tatto 
