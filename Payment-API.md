@@ -25,7 +25,7 @@ Example of implementation of Conekta on the Frontend: [Conekta Front Example](ht
 
 ## PayPal
 
-send to: `/paypal` to request a charge you have to send a POST request to `/paypal` where you have to send the [Header x-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
+To request a charge you have to send a POST request to `/paypal` where you have to send the [Header x-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 - ```itemId```: Integer, *     --- Id of the item to be purchased,
 - ```itemType```: Integer,  **required**  --- Id of the type of item to be purchased based on the 
