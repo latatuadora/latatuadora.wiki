@@ -17,18 +17,15 @@ where you have to send the  [Header X-Authorization](https://github.com/amorenoh
 - ```artist```: Integer  --- Tattoo Artist ID,
 - ```image```: File        --- Tattoo Image 
 
-## Aprove Tattoos
-_Only Admin User can approve Tattoos_
-To approve a Tattoo you have to send a PUT request to:
+## Approve Tattoo
+For Approve tattoos you have to send a PUT request to:
+
 ```
-/tattoo/approve
+/tattoo/approve/:id
 ```
-where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and the following values:
-```js
-{
-  publicate: true
-}
-```
+Where ```id``` is the Tatto ID and you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and value ​​that are specified below:
+  
+- ```publicate```: Boolean  ---True for Approve Tatto 
 
 ## Get Tattos
 ### Approved Tattoos
@@ -323,12 +320,3 @@ The response will be:
 ```
 {"message": "favorite is removed"}
 ```
-## Approve Tattoo
-For Approve tattoos you have to send a PUT request to:
-
-```
-/tattoo/approve/:id
-```
-Where ```id``` is the Tatto ID and you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and value ​​that are specified below:
-  
-- ```publicate```: Boolean  ---True for Approve Tatto 
