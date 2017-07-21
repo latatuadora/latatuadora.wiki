@@ -17,6 +17,19 @@ where you have to send the  [Header X-Authorization](https://github.com/amorenoh
 - ```artist```: Integer  --- Tattoo Artist ID,
 - ```image```: File        --- Tattoo Image 
 
+## Aprove Tattoos
+_Only Admin User can approve Tattoos_
+To approve a Tattoo you have to send a PUT request to:
+```
+/tattoo/approve
+```
+where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and the following values:
+```js
+{
+  publicate: true
+}
+```
+
 ## Get Tattos
 ### Approved Tattoos
 To get  **all Approved Tattoos** you have to send a GET request to:
