@@ -54,12 +54,24 @@ An example of response will be:
     "updatedAt": "2017-07-14T21:32:58.000Z",
     "id": 18,
     "realImageUrl": null,
-    "sellImageUrl": null
+    "sellImageUrl": null,
+    "publicate": "false"
 }
 ``` 
+## Approve Flash
+_Only Admin User can approve Flash_
+For Approve flashes you have to send a PUT request to:
+
+```
+/flash/approve/:id
+```
+Where ```id``` is the Flash ID and you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and value ​​that are specified below:
+  
+- ```publicate```: Boolean  ---True for Approve Tatto 
 
 ## Get Flash
-To get  **all Flash** you have to send a GET request to:
+### Get Approved Flashes
+To get  **all approved Flash** you have to send a GET request to:
  
 ```
     /flash
@@ -114,6 +126,7 @@ The response will be an Array, an example of response is:
     "copyrigth": true,
     "sell": false,
     "id": 1,
+    "publicated": true,
     "createdAt": null,
     "updatedAt": null
   },
@@ -163,6 +176,121 @@ The response will be an Array, an example of response is:
     "copyrigth": true,
     "sell": false,
     "id": 2,
+    "publicated": true,
+    "createdAt": null,
+    "updatedAt": null
+  }
+]
+```
+### Get Not approved Tattoos
+_Only Admin User can consult not approved Tattoos_
+
+To get  **all not Approved Tattoos** you have to send a GET request to:
+ 
+```
+    /tattoo/notApproved
+```
+Where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token)
+The response will be an Array, an example of response is:
+```js
+[
+  {
+    "elementId": [
+      {
+        "flashId": 1,
+        "element": 2,
+        "id": 11,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "styleId": [
+      {
+        "flashId": 1,
+        "style": 2,
+        "id": 1,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 1,
+        "style": 1,
+        "id": 3,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 1,
+        "style": 7,
+        "id": 14,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "sizeId": {
+      "description": "large",
+      "id": 3,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "realImageUrl": "../images/realImg.jpg",
+    "sellImageUrl": "../images/sellImg.jpg",
+    "amount": 250,
+    "significant": "mock signicant",
+    "copyrigth": true,
+    "sell": false,
+    "id": 1,
+    "publicated": false,
+    "createdAt": null,
+    "updatedAt": null
+  },
+  {
+    "elementId": [
+      {
+        "flashId": 2,
+        "element": 8,
+        "id": 7,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 2,
+        "element": 1,
+        "id": 14,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "styleId": [
+      {
+        "flashId": 2,
+        "style": 9,
+        "id": 13,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 2,
+        "style": 4,
+        "id": 18,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "sizeId": {
+      "description": "medium",
+      "id": 2,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "realImageUrl": "../images/realImg.jpg",
+    "sellImageUrl": "../images/sellImg.jpg",
+    "amount": 300,
+    "significant": "mock signicant",
+    "copyrigth": true,
+    "sell": false,
+    "id": 2,
+    "publicated": false,
     "createdAt": null,
     "updatedAt": null
   }
