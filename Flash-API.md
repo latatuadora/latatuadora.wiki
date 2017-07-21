@@ -299,7 +299,7 @@ The response will be an Array, an example of response is:
 ]
 ```
 ## Get flashes by Studio
-To get  **all not Approved Tattoos** you have to send a GET request to:
+To get  flashes by studio you have to send a GET request to:
  
 ```
     /tattoo/studio/:id
@@ -356,7 +356,8 @@ The response will be an Array, an example of response is:
     "id": 2,
     "publicated": false,
     "createdAt": null,
-    "updatedAt": null
+    "updatedAt": null,
+    "studio": 1
   }
 ]
 ```
