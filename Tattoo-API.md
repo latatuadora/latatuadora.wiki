@@ -18,7 +18,8 @@ where you have to send the  [Header X-Authorization](https://github.com/amorenoh
 - ```image```: File        --- Tattoo Image 
 
 ## Get Tattos
-To get  **all Tattoos** you have to send a GET request to:
+### Approved Tattoos
+To get  **all Approved Tattoos** you have to send a GET request to:
  
 ```
     /tattoo
@@ -87,6 +88,86 @@ The response will be an Array, an example of response is:
     "image": "../images/mocktattoo.jpg",
     "name": "Tattoo",
     "publicate": true,
+    "votes": 14,
+    "createdAt": null,
+    "updatedAt": null
+  }
+]
+```
+
+### Get Not approved Tattoos
+_Only Admin User can consult not approved Tattoos_
+
+To get  **all not Approved Tattoos** you have to send a GET request to:
+ 
+```
+    /tattoo/notApproved
+```
+Where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token)
+The response will be an Array, an example of response is:
+
+```
+[
+  {
+    "element": {
+      "id": 8,
+      "name": "Lobo",
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "partbody": {
+      "name": "Pies",
+      "id": 7,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "style": {
+      "name": "Trash Polka",
+      "calculatorText": "styletext",
+      "quotation": true,
+      "imgUrl": null,
+      "id": 5,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "id": 1,
+    "dimensionsX": 1,
+    "dimensionsY": 9,
+    "image": "../images/mocktattoo.jpg",
+    "name": "Tattoo",
+    "publicate": false,
+    "votes": 15,
+    "createdAt": null,
+    "updatedAt": null
+  },
+  {
+    "element": {
+      "id": 6,
+      "name": "Arbol",
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "partbody": {
+      "name": "Manos",
+      "id": 4,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "style": {
+      "name": "OldSchol",
+      "calculatorText": "styletext",
+      "quotation": true,
+      "imgUrl": null,
+      "id": 1,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "id": 2,
+    "dimensionsX": 4,
+    "dimensionsY": 9,
+    "image": "../images/mocktattoo.jpg",
+    "name": "Tattoo",
+    "publicate": false,
     "votes": 14,
     "createdAt": null,
     "updatedAt": null
