@@ -59,7 +59,7 @@ An example of response will be:
 }
 ``` 
 ## Approve Flash
-_Only Admin User can approve Flash_
+_Only Admin User can approve Flash_ </br>
 For Approve flashes you have to send a PUT request to:
 
 ```
