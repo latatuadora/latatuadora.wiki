@@ -298,7 +298,68 @@ The response will be an Array, an example of response is:
   }
 ]
 ```
-
+## Get flashes by Studio
+To get  **all not Approved Tattoos** you have to send a GET request to:
+ 
+```
+    /tattoo/studio/:id
+```
+Where ```id``` is the Studio ID.
+The response will be an Array, an example of response is:
+```js
+[   
+  {
+    "elementId": [
+      {
+        "flashId": 2,
+        "element": 8,
+        "id": 7,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 2,
+        "element": 1,
+        "id": 14,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "styleId": [
+      {
+        "flashId": 2,
+        "style": 9,
+        "id": 13,
+        "createdAt": null,
+        "updatedAt": null
+      },
+      {
+        "flashId": 2,
+        "style": 4,
+        "id": 18,
+        "createdAt": null,
+        "updatedAt": null
+      }
+    ],
+    "sizeId": {
+      "description": "medium",
+      "id": 2,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    "realImageUrl": "../images/realImg.jpg",
+    "sellImageUrl": "../images/sellImg.jpg",
+    "amount": 300,
+    "significant": "mock signicant",
+    "copyrigth": true,
+    "sell": false,
+    "id": 2,
+    "publicated": false,
+    "createdAt": null,
+    "updatedAt": null
+  }
+]
+```
 ## Get flash Filters
 
 If you want to filter your request you have 2 filters: By style and by element and you can combine filters.
