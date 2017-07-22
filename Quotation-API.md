@@ -42,7 +42,7 @@ Where you have to send the following value:
 The default value is False.
 
 
-#Find Quotations by Studio
+## Find Quotations by Studio
 
 To search for quotes by study you have to send a GET reques to
 ```
