@@ -10,6 +10,7 @@ where you have to send the values ​​that are specified below:
 
 - ```dimensionsX```: float, **required**
 - ```dimensionsY```: float, **required**
+- ```bodypart```: integer, **required**
 - ```style```: integer, **required**
 - ```comments```: String 
 - ```name``` : String, **required**
