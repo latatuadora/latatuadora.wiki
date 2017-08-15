@@ -17,6 +17,14 @@ where you have to send the  [Header X-Authorization](https://github.com/amorenoh
 - ```artist```: Integer  --- Tattoo Artist ID,
 - ```image```: File        --- Tattoo Image 
 
+## BodyParts
+For getting the body parts related with the tattoo
+
+```
+/tattoo/bodyParts
+```
+
+
 ## Approve Tattoo
 For Approve tattoos you have to send a PUT request to:
 
