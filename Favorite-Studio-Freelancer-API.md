@@ -1,12 +1,18 @@
-## Add new Favorite Studio
+## Add new Favorite Studio/Freelancer
 To add a new favorite you have to send a POST request to:
  
 ```
     /studiofav
 ```
+OR
+```
+    /freelancerfav
+```
 where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 - ```studio: Integer ``` **required**  --- Favorite Studio ID
+OR
+- ```freelancer: Integer ``` **required**  --- Favorite freelancer ID
 
 The response will be:
 
@@ -14,11 +20,15 @@ The response will be:
 {"message": "favorite is added"}
 ```
 
-### Get Favorites Studio by User
-To get a favorites Studio by User you have to send a Get request to:
+### Get Favorites Studio/Freelancer by User
+To get a favorites Studio/Freelancer by User you have to send a Get request to:
  
 ```
     /studiofav
+```
+OR
+```
+    /freelancerfav
 ```
 where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token)
 
@@ -51,11 +61,15 @@ The response will be an array like this:
 
 ```
 
-### Get all favorites of a studio
-To get a favorites Studio by User you have to send a Get request to:
+### Get all favorites of a studio/freelancer
+To get the count of favorites of a studio/freelancer, you have to send a Get request to:
  
 ```
     /studiofav/count
+```
+OR
+```
+    /freelancerfav/count
 ```
 No token required.
 
@@ -64,15 +78,25 @@ No token required.
 ```
 
 
-### Remove Favorite Studio
-To remove a favorite flash you have to send a DELETE request to:
+### Remove Favorite Studio/Freelancer
+To remove a favorite Studio/Freelancer you have to send a DELETE request to:
  
 ```
     /studiofav
 ```
+
+OR
+
+```
+    /freelancerfav
+```
 where you have to send the [Header X-Authorization](https://github.com/amorenoh90/latatuadora/wiki/Authentication-Token) and values ​​that are specified below:
 
 - ```studio: Integer ``` **required**  ---Favorite Studio ID
+
+OR
+
+- ```freelancer: Integer ``` **required**  ---Favorite freelancer ID
 
 The response will be:
 
