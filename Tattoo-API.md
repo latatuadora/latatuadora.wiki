@@ -313,6 +313,20 @@ The response will be an array like this:
     }
 ]
 ```
+### Get all favorites of a tattoo
+To get a favorites Studio by User you have to send a Get request to:
+ 
+```
+    /tattoofav/count
+```
+No token required.
+
+```
+{ count: 0 }
+```
+
+
+
 ### Remove Favorite Tattoo
 To remove a favorite tattoo you have to send a DELETE request to:
  
