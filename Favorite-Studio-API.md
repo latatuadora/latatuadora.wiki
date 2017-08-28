@@ -50,6 +50,20 @@ The response will be an array like this:
  ]
 
 ```
+
+### Get all favorites of a studio
+To get a favorites Studio by User you have to send a Get request to:
+ 
+```
+    /studiofav/count
+```
+No token required.
+
+```
+{ count: 0 }
+```
+
+
 ### Remove Favorite Studio
 To remove a favorite flash you have to send a DELETE request to:
  
