@@ -44,7 +44,7 @@ To edit a user, simply send a PUT request to `/edit` containing the data to be m
 * Artist: 
 ```JSON
 {
-  "form":"freelancer",
+  "form":"artist",
   "id":"int",
   "name":"string",
   "avatarUrl":"string",
