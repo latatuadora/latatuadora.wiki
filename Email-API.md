@@ -1,6 +1,6 @@
 ## Sending an email
 
-To send and email with custom information, :
+To send and email with custom content, send a `POST` request to `/email` containing the following parameters:
 
 ```JSON
 {
