@@ -521,3 +521,6 @@ To update a flash you must to send a `PUT` request to: `/flash` specifying the f
   "id":1
 }
 ```
+
+### Getting sold Flashes
+To get an array of sold flashes you must to send a `GET` request to: `/flash/sold`.
