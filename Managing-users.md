@@ -59,3 +59,7 @@ To edit a user, simply send a PUT request to `/edit` containing the data to be m
   "bio":"string"
 }
 ```
+
+## Getting paid, unexpired freelancers or studios
+
+To get an array containing the users whose type is either freelancer or studio, whose memberships are unexpired and paid, simply send a `GET` request to these endpoints `/freelancer/paid`, `/studio/paid`.
