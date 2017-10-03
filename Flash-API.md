@@ -489,19 +489,35 @@ The response will be:
 ```
 
 ### Removing a Flash
-To remove a flash you must to send a DELETE request to: `/flash` specifying the flash id as follows:
+To remove a flash you must to send a `DELETE` request to: `/flash` specifying the flash id as follows:
 
 ```JSON
 {
-"flash": "id"
+   "flash": "id"
 }
 ```
 
 ### Publishing a Flash
-To publish a flash you must to send a POST request to: `/flash/publish` specifying the flash id as follows:
+To publish a flash you must to send a `POST` request to: `/flash/publish` specifying the flash id as follows:
 
 ```JSON
 {
-"flash": "id"
+   "flash": "id"
+}
+```
+### Updating a Flash
+To update a flash you must to send a `PUT` request to: `/flash` specifying the flash id and parameters to be modified, as follows:
+
+```JSON
+{
+  "amount":900,
+  "sizeId":2,
+  "significant":"modified flash",
+  "artist":2,
+  "copyrigth":false,
+  "styleId":7,
+  "elementId":4,
+  "publicate":false,
+  "id":1
 }
 ```
