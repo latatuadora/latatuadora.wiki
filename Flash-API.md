@@ -487,3 +487,21 @@ The response will be:
 ```js
 {"message": "favorite is removed"}
 ```
+
+### Removing a Flash
+To remove a flash you must to send a DELETE request to: `/flash` specifying the flash id as follows:
+
+```JSON
+{
+"flash": "id"
+}
+```
+
+### Publishing a Flash
+To publish a flash you must to send a POST request to: `/flash/publish` specifying the flash id as follows:
+
+```JSON
+{
+"flash": "id"
+}
+```
