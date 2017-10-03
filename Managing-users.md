@@ -62,4 +62,8 @@ To edit a user, simply send a PUT request to `/edit` containing the data to be m
 
 ## Getting paid, unexpired freelancers or studios
 
-To get an array containing the users whose type is either freelancer or studio, whose memberships are unexpired and paid, simply send a `GET` request to these endpoints `/freelancer/paid`, `/studio/paid`.
+To get an array containing users whose type is either freelancer or studio, whose memberships are unexpired and paid, simply send a `GET` request to these endpoints `/freelancer/paid`, `/studio/paid`.
+
+## Getting nearby freelancers or studios
+
+To get an array containing users whose type is either freelancer or studio, whose locations are nearby to the specified, simply send a `GET` request to these endpoints `/freelancer/nearby`, `/studio/nearby` containing a parameters as follows `?long=x&lat=y`.
